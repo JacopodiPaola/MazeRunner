@@ -1,0 +1,15 @@
+# Build outputs
+/build/
+**/build-game/
+**/fltk-1.4.5/
+*.o
+MazeRunner
+MazeRunnerFLTKGame
+maze_runner
+maze_runner\ copy
+
+# Local editor and runtime files
+.DS_Store
+.Rhistory
+.vscode/
+**/last_run.txt
